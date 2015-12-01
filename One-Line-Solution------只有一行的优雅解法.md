@@ -1,1 +1,3 @@
-waiting
+One line solution mostly are from Leetcode discuss. Just for fun and get a glance to powerful Ruby.
+
+Waiting for modify...
